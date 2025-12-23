@@ -1,0 +1,11 @@
+<!-- <p>child works!</p> -->
+<div [ngStyle]="{'background-color':'pink'}" class="Product">
+<h1>{{productList.name}}</h1>
+<!-- <h4>{{productList.company}}</h4> -->
+<h4>{{productList.description}}</h4>
+<b><h4>{{productList.price}}</h4></b>
+<h4>מחיר לאחר ההנחה {{productList.price-(productList.discountPercentage*productList.price)}}</h4>
+<h4 *ngIf="(productList.discountPercentage*productList.price)>300">הנחה משתלמת</h4>
+<h4>{{productList.purchaseCount}}</h4>
+<button (click)="forPurcash()">לרכישה</button>
+</div>

@@ -1,0 +1,22 @@
+<p>parent works!</p>
+<div>
+<table border="1">
+    <tr>
+        <td>שם מוצר</td>
+        <td>חברה</td>
+        <td>תאור</td>
+        <td>מחיר</td>
+        <td>אחוזי הנחה</td>
+        <td>מספר רכישות</td>
+    </tr>
+    <tr *ngFor="let p of Product">
+        <td>{{p.name}}</td>
+        <td>{{p.company}}</td>
+        <td>{{p.description}}</td>
+        <td>{{p.price}}</td>
+        <td>{{p.discountPercentage}}%</td>
+        <td>{{p.purchaseCount}}</td>
+        
+    </tr>
+</table></div>
+<app-child [productList]="p" *ngFor="let p of Product" (buy)="updateProduct($event)"></app-child>

@@ -1,0 +1,16 @@
+<form name="formUser" #myForm="ngForm"  (submit)="send()">
+    <input type="text" placeholder="שם המזמין" [(ngModel)]="userName" name="user" #user1="ngModel" required>
+    <input type="date" placeholder="תאריך" [(ngModel)]="date" name="date" required>
+    <input type="text" placeholder="כתובת" [(ngModel)]="address" name="addr" required>
+    <input type="text" placeholder="עיר" [(ngModel)]="city" name="city"  required>
+    <input type="tel" placeholder="טלפון" [(ngModel)]="tel" name="phone" required minlength="9" maxlength="10">
+    <select name="resion" id="" aria-placeholder="סיבת התיקון">
+     <option value="" disabled selected>סיבת התיקון</option>
+        <option value="1">התקנת מוצר חדש</option>
+        <option value="2">תקלה בתקופת אחריות החברה</option>
+        <option value="3">תקלה לאחר תקופת אחריות</option>
+    </select>
+    <input type="number" name="invoiceNumber" [(ngModel)]="invoiceNumber" [required]="isInvoiceRequired" placeholder="מספר חשבונית">
+ <!-- <input type="text" placeholder="תאור תקלה"  required *ngIf="value!=1?" > -->
+    <button type="submit" [disabled]="!myForm.valid">שלח</button>
+</form>

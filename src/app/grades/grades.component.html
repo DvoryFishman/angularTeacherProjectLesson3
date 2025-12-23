@@ -1,0 +1,8 @@
+
+<tr *ngFor="let g of grade;">
+  <td ngIf="g.grade>60 ? 'עבר': 'לא עבר'">{{g.profession}} - {{g.grade}}</td>
+</tr>
+
+<p *ngFor="let g of grade;">
+ {{g.profession}} - {{g.grade}}
+</p>

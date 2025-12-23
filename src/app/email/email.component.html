@@ -1,0 +1,9 @@
+<body>
+    <p>email works!</p>
+    <br>{{email}}
+    <br><br>
+    <input type="email"  (mouseenter)="showMessage=true" (mouseleave)="showMessage=false" (keyup)="changeLan($event)">
+    <button (click)="buttonEending()">&#64;gmail.com</button> 
+    <div *ngIf="showMessage" class="tooltip">{{message}}</div>
+   
+</body>
